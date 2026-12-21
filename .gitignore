@@ -1,0 +1,19 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment and editor files
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# MLflow local tracking store (downloaded separately as workflow artifact)
+mlruns/
+
+# Generated model files are transferred through GitHub Actions artifacts
+models/*.joblib
+models/metadata.json
